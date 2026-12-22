@@ -1,0 +1,141 @@
+{
+ "pageProps": {
+  "initialState": {
+   "ryvussApi": {
+    "queries": {
+     "getCarNormal(sample)": {
+      "data": {
+       "SearchResults": [
+        {
+         "Id": "10000001",
+         "Photos": [
+          {
+           "type": "003",
+           "location": "/carpicture/10000001_003.jpg",
+           "ordering": 3
+          },
+          {
+           "type": "001",
+           "location": "/carpicture/10000001_001.jpg",
+           "ordering": 1
+          }
+         ],
+         "Manufacturer": "벤츠",
+         "Model": "E-클래스 W213",
+         "ModelGroup": "E-클래스",
+         "Badge": "E63 AMG 4MATIC+",
+         "Year": 201807,
+         "FormYear": "2018",
+         "Mileage": 95000,
+         "Price": 4890,
+         "SellType": "일반",
+         "OfficeCityState": "경기"
+        },
+        {
+         "Id": "10000002",
+         "Photos": [
+          {
+           "type": "003",
+           "location": "/carpicture/10000002_003.jpg",
+           "ordering": 3
+          },
+          {
+           "type": "001",
+           "location": "/carpicture/10000002_001.jpg",
+           "ordering": 1
+          }
+         ],
+         "Manufacturer": "벤츠",
+         "Model": "S-클래스 W222",
+         "ModelGroup": "S-클래스",
+         "Badge": "S63 AMG 4MATIC 쿠페",
+         "Year": 201507,
+         "FormYear": "2015",
+         "Mileage": 134000,
+         "Price": 5190,
+         "SellType": "일반",
+         "OfficeCityState": "경기"
+        },
+        {
+         "Id": "10000003",
+         "Photos": [
+          {
+           "type": "003",
+           "location": "/carpicture/10000003_003.jpg",
+           "ordering": 3
+          },
+          {
+           "type": "001",
+           "location": "/carpicture/10000003_001.jpg",
+           "ordering": 1
+          }
+         ],
+         "Manufacturer": "포르쉐",
+         "Model": "911 (992)",
+         "ModelGroup": "911",
+         "Badge": "카레라 4S 카브리올레",
+         "Year": 202007,
+         "FormYear": "2020",
+         "Mileage": 52000,
+         "Price": 12500,
+         "SellType": "일반",
+         "OfficeCityState": "부산"
+        },
+        {
+         "Id": "10000004",
+         "Photos": [
+          {
+           "type": "003",
+           "location": "/carpicture/10000004_003.jpg",
+           "ordering": 3
+          },
+          {
+           "type": "001",
+           "location": "/carpicture/10000004_001.jpg",
+           "ordering": 1
+          }
+         ],
+         "Manufacturer": "포르쉐",
+         "Model": "파나메라",
+         "ModelGroup": "파나메라",
+         "Badge": "4.8 GTS",
+         "Year": 201407,
+         "FormYear": "2014",
+         "Mileage": 161000,
+         "Price": 2750,
+         "SellType": "일반",
+         "OfficeCityState": "서울"
+        },
+        {
+         "Id": "10000005",
+         "Photos": [
+          {
+           "type": "003",
+           "location": "/carpicture/10000005_003.jpg",
+           "ordering": 3
+          },
+          {
+           "type": "001",
+           "location": "/carpicture/10000005_001.jpg",
+           "ordering": 1
+          }
+         ],
+         "Manufacturer": "벤츠",
+         "Model": "GLE-클래스 W167",
+         "ModelGroup": "GLE-클래스",
+         "Badge": "GLE300d 4MATIC",
+         "Year": 202507,
+         "FormYear": "2025",
+         "Mileage": 15000,
+         "Price": 9600,
+         "SellType": "리스",
+         "OfficeCityState": "서울"
+        }
+       ]
+      }
+     }
+    }
+   }
+  }
+ }
+}

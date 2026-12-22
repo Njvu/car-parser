@@ -1,0 +1,136 @@
+{
+ "returnCode": 1,
+ "returnCodeDesc": "Success",
+ "data": {
+  "results": {
+   "totalElements": 5,
+   "content": [
+    {
+     "dynamicLotDetails": {
+      "currentBid": 54000,
+      "lotSold": false
+     },
+     "lotNumberStr": "70000001",
+     "ln": 70000001,
+     "mkn": "FERRARI",
+     "lm": "488 GTB",
+     "lcy": 2019,
+     "fv": "TESTVIN0000000001",
+     "orr": 0.0,
+     "yn": "CO - DENVER SOUTH",
+     "cuc": "USD",
+     "ad": 1797879600000,
+     "hb": 54000.0,
+     "bnp": 122000.0,
+     "dd": "SIDE",
+     "lmtd": "488 GTB ",
+     "ldu": "salvage-2019-ferrari-488-gtb-co-denver-south",
+     "tims": "https://images.example.test/lots/70000001_thb.jpg",
+     "locCountry": "USA",
+     "locCity": "DENVER SOUTH",
+     "locState": "CO"
+    },
+    {
+     "dynamicLotDetails": {
+      "currentBid": 56000,
+      "lotSold": false
+     },
+     "lotNumberStr": "70000002",
+     "ln": 70000002,
+     "mkn": "FERRARI",
+     "lm": "CALIFORNIA",
+     "lcy": 2012,
+     "fv": "TESTVIN0000000002",
+     "orr": 38556.0,
+     "yn": "CT - HARTFORD SPRINGFIELD",
+     "cuc": "USD",
+     "ad": 1797904800000,
+     "hb": 56000.0,
+     "bnp": 59900.0,
+     "dd": "MINOR DENT/SCRATCHES",
+     "lmtd": "CALIFORNIA ",
+     "ldu": "salvage-2012-ferrari-california-ct-hartford-springfield",
+     "tims": "https://images.example.test/lots/70000002_thb.jpg",
+     "locCountry": "USA",
+     "locCity": "HARTFORD SPRINGFIELD",
+     "locState": "CT"
+    },
+    {
+     "dynamicLotDetails": {
+      "currentBid": 0,
+      "lotSold": false
+     },
+     "lotNumberStr": "70000003",
+     "ln": 70000003,
+     "mkn": "FERRARI",
+     "lm": "458 ITALIA",
+     "lcy": 2010,
+     "fv": "TESTVIN0000000003",
+     "orr": 0.0,
+     "yn": "AB - CALGARY",
+     "cuc": "USD",
+     "ad": 1797962400000,
+     "hb": 0.0,
+     "bnp": 0.0,
+     "dd": "BURN",
+     "lmtd": "458 ITALIA ",
+     "ldu": "salvage-2010-ferrari-458-italia-ab-calgary",
+     "tims": "https://images.example.test/lots/70000003_thb.jpg",
+     "locCountry": "CAN",
+     "locCity": "CALGARY",
+     "locState": "AB"
+    },
+    {
+     "dynamicLotDetails": {
+      "currentBid": 0,
+      "lotSold": false
+     },
+     "lotNumberStr": "70000004",
+     "ln": 70000004,
+     "mkn": "FERRARI",
+     "lm": "SF90 STRADALE",
+     "lcy": 2021,
+     "fv": "TESTVIN0000000004",
+     "orr": 0.0,
+     "yn": "FL - MIAMI SOUTH",
+     "cuc": "USD",
+     "ad": null,
+     "hb": 0.0,
+     "bnp": 0.0,
+     "dd": "WATER/FLOOD",
+     "lmtd": "SF90 STRADALE ",
+     "ldu": "salvage-2021-ferrari-sf90-stradale-fl-miami-south",
+     "tims": "https://images.example.test/lots/70000004_thb.jpg",
+     "locCountry": "USA",
+     "locCity": "MIAMI SOUTH",
+     "locState": "FL"
+    },
+    {
+     "dynamicLotDetails": {
+      "currentBid": 75000,
+      "lotSold": false
+     },
+     "lotNumberStr": "70000005",
+     "ln": 70000005,
+     "mkn": "FERRARI",
+     "lm": "296 GTB",
+     "lcy": 2024,
+     "fv": "TESTVIN0000000005",
+     "orr": 4476.0,
+     "yn": "FL - MIAMI NORTH",
+     "cuc": "USD",
+     "ad": 1797951600000,
+     "hb": 75000.0,
+     "bnp": 0.0,
+     "dd": "WATER/FLOOD",
+     "lmtd": "296 GTB ",
+     "ldu": "salvage-2024-ferrari-296-gtb-fl-miami-north",
+     "tims": "https://images.example.test/lots/70000005_thb.jpg",
+     "locCountry": "USA",
+     "locCity": "MIAMI NORTH",
+     "locState": "FL"
+    }
+   ]
+  }
+ }
+}

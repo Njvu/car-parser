@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Parser</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="app.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <b>Car Parser</b>
+  <nav data-label="pages">
+    <a href="#listings" data-t="listings"></a>
+    <a href="#auctions"><span data-t="auctions"></span><span id="count"></span></a>
+  </nav>
+  <div class="choice" hidden>
+    <select id="cur" data-label="currency"></select>
+    <select id="lang" data-label="language"><option value="en">English</option><option value="ru">Русский</option></select>
+  </div>
+</header>
+
+<main>
+  <noscript>The app needs JavaScript.</noscript>
+  <p id="demo" class="note" hidden><span data-t="demo_on"></span> <a href="./" data-t="demo_off"></a></p>
+  <p id="problem" class="error" role="alert" hidden></p>
+  <p id="loading" class="note" data-t="loading"></p>
+
+  <form id="search" novalidate hidden>
+    <div class="columns">
+      <fieldset class="brands"><legend data-t="brands"></legend></fieldset>
+      <div>
+        <fieldset>
+          <legend data-t="countries"></legend>
+          <div id="sites" class="ticks"></div>
+          <div id="uae">
+            <label class="row" id="city"><span data-t="city"></span> <select data-key="city"></select></label>
+            <label class="tick"><input type="checkbox" data-key="gcc"> <span data-t="gcc"></span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend data-t="filters"></legend>
+          <div class="limits"></div>
+          <label class="row"><span data-t="seller"></span> <select data-key="seller">
+            <option value="any" data-t="seller_any"></option>
+            <option value="owner" data-t="seller_owner"></option>
+            <option value="dealer" data-t="seller_dealer"></option>
+          </select></label>
+        </fieldset>
+        <fieldset>
+          <legend data-t="reports"></legend>
+          <label class="tick"><input type="checkbox" data-key="drops"> <span data-t="drops"></span></label>
+          <label class="tick"><input type="checkbox" data-key="paused"> <span data-t="paused"></span></label>
+          <p class="note" id="where"></p>
+          <p id="last" hidden><button type="button" data-t="send_latest"></button>
+            <span class="note" role="status" data-t="send_latest_note"></span></p>
+        </fieldset>
+        <p class="note" id="empty"></p>
+      </div>
+    </div>
+    <div class="bar">
+      <button class="main" data-t="save"></button>
+      <button type="reset" data-t="reset"></button>
+      <span class="status" role="status"></span>
+    </div>
+  </form>
+
+  <section id="lots" hidden>
+    <details id="filter-box">
+      <summary><span data-t="filter"></span> <span class="note" id="not-applied" data-t="not_applied" hidden></span></summary>
+      <form id="filter" novalidate>
+        <div class="columns">
+          <fieldset class="brands"><legend data-t="brands"></legend></fieldset>
+          <div>
+            <fieldset>
+              <legend data-t="auctions"></legend>
+              <div id="sources" class="ticks"></div>
+            </fieldset>
+            <fieldset>
+              <legend data-t="filters"></legend>
+              <div class="limits"></div>
+              <p class="note" data-t="price_note"></p>
+              <label class="row"><span data-t="damage"></span> <select data-key="dmg">
+                <option value="any" data-t="damage_any"></option>
+                <option value="noserious" data-t="damage_noserious"></option>
+                <option value="light" data-t="damage_light"></option>
+                <option value="none" data-t="damage_none"></option>
+              </select></label>
+              <label class="row"><span data-t="when"></span> <select data-key="when">
+                <option value="any" data-t="when_any"></option>
+                <option value="24h" data-t="when_24h"></option>
+                <option value="3d" data-t="when_3d"></option>
+                <option value="7d" data-t="when_7d"></option>
+              </select></label>
+              <label class="tick"><input type="checkbox" data-key="bn"> <span data-t="buy_now_only"></span></label>
+            </fieldset>
+            <fieldset>
+              <legend data-t="states"></legend>
+              <div id="states" class="ticks"></div>
+              <p class="note" id="states-note"></p>
+            </fieldset>
+          </div>
+        </div>
+        <div class="bar">
+          <button class="main" data-t="apply"></button>
+          <button type="reset" data-t="reset"></button>
+          <span class="status" role="status"></span>
+        </div>
+        <p class="note" data-t="reset_note"></p>
+      </form>
+    </details>
+    <div id="failed"></div>
+    <p id="message" role="status"></p>
+    <div id="found" hidden>
+      <p class="line">
+        <span id="total"></span>
+        <label><span data-t="sort_by"></span> <select id="sort">
+          <option value="sale" data-t="sale"></option>
+          <option value="price" data-t="price_word"></option>
+          <option value="year" data-t="year"></option>
+          <option value="km" data-t="mileage"></option>
+        </select></label>
+        <button type="button" class="link" id="direction"></button>
+      </p>
+      <table class="lots">
+        <thead><tr></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p><button type="button" id="more" hidden></button></p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
